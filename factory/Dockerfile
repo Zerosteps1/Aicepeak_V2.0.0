@@ -1,6 +1,6 @@
 # Build from trusted base only. Runtime resolves this image to its sha256 ID.
 # No provider credentials or host home directories enter the image.
-FROM node:26.12.0-bookworm-slim@sha256:742a0fe7320e09e0321222b68165e6ac731d30470e7ea7f98f9bfc3a6e1034fe
+FROM node:26.14.0-bookworm-slim@sha256:c54438ba7af5c051f986abcbd084d07111a0c442343f3c27941806a4dddcb57c
 
 RUN apt-get update \
     && apt-get install --yes --no-install-recommends python3 git ca-certificates ripgrep \
